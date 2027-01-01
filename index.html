@@ -4,31 +4,48 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <title>Velvet Roast | Premium Café</title>
 
-    <title>Velvet Roast | Luxury Café</title>
+    <meta name="description"
+        content="Discover Velvet Roast, a premium café for exceptional coffee, desserts and memorable moments.">
 
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION BAR -->
-    <header>
+    <!-- NAVIGATION -->
+    <header class="header">
+
         <nav class="navbar">
 
             <a href="#home" class="logo">
                 VELVET <span>ROAST.</span>
             </a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#about">Our Story</a></li>
                 <li><a href="#menu">Menu</a></li>
-                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#contact">Contact</a></li>
+
             </ul>
 
             <a href="#contact" class="nav-btn">
@@ -36,30 +53,87 @@
             </a>
 
         </nav>
+
     </header>
 
 
     <!-- HERO SECTION -->
-    <section id="home" class="hero">
+    <main>
+
+    <section class="hero" id="home">
 
         <div class="hero-content">
 
-            <p class="small-heading">
-                WELCOME TO VELVET ROAST
+            <p class="eyebrow">
+                A PREMIUM COFFEE EXPERIENCE
             </p>
 
             <h1>
-                Where Every Sip
-                <span>Feels Special.</span>
+                Every Cup Has
+                <span>A Story.</span>
             </h1>
 
             <p class="hero-description">
-                Experience rich coffee, delicious flavours
-                and unforgettable moments.
+                Discover the art of exceptional coffee,
+                handcrafted flavours and beautiful moments
+                at Velvet Roast.
             </p>
 
-            <a href="#menu" class="main-btn">
-                Explore Our Menu
+            <div class="hero-buttons">
+
+                <a href="#menu" class="main-btn">
+                    Explore Our Menu
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover Our Story
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-note">
+            GOOD COFFEE. GREAT MOMENTS.
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+                alt="Warm and welcoming coffee shop interior">
+
+        </div>
+
+        <div class="about-content">
+
+            <p class="eyebrow">OUR STORY</p>
+
+            <h2>
+                More Than Just
+                <span>Coffee.</span>
+            </h2>
+
+            <p>
+                Welcome to Velvet Roast, where every little
+                detail is designed to make your coffee
+                experience special.
+            </p>
+
+            <p>
+                From carefully prepared coffee to delicious
+                desserts, we bring together wonderful flavours
+                and a relaxing atmosphere.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Come Visit Us →
             </a>
 
         </div>
@@ -67,81 +141,217 @@
     </section>
 
 
-    <!-- ABOUT SECTION -->
-    <section id="about" class="about">
-
-        <div class="section-heading">
-
-            <p>OUR STORY</p>
-
-            <h2>More Than Just Coffee</h2>
-
-        </div>
-
-        <p class="about-text">
-            At Velvet Roast, we believe every cup of coffee
-            tells a story. We bring together quality coffee,
-            fresh ingredients and a welcoming atmosphere
-            to create memorable experiences.
-        </p>
-
-    </section>
-
-
     <!-- MENU SECTION -->
-    <section id="menu" class="menu">
+    <section class="menu section-padding" id="menu">
 
         <div class="section-heading">
 
-            <p>DISCOVER OUR MENU</p>
+            <p class="eyebrow">A TASTE OF VELVET ROAST</p>
 
-            <h2>Our Special Selection</h2>
+            <h2>Our Special Menu</h2>
+
+            <p>
+                Handcrafted favourites made to brighten
+                your day.
+            </p>
 
         </div>
 
         <div class="menu-container">
 
-            <div class="menu-card">
+            <!-- MENU ITEM 1 -->
+            <article class="menu-card">
 
                 <img
-                    src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600"
-                    alt="Classic cappuccino coffee">
+                    src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=700"
+                    alt="Classic cappuccino">
 
-                <h3>Classic Cappuccino</h3>
+                <div class="menu-info">
 
-                <p>Rich espresso with creamy milk foam.</p>
+                    <div class="menu-title">
+                        <h3>Classic Cappuccino</h3>
+                        <span>₹180</span>
+                    </div>
 
-                <h4>₹180</h4>
+                    <p>
+                        Rich espresso with smooth milk foam.
+                    </p>
 
-            </div>
+                </div>
 
-
-            <div class="menu-card">
-
-                <img
-                    src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
-                    alt="Caramel latte coffee">
-
-                <h3>Caramel Latte</h3>
-
-                <p>Smooth coffee with sweet caramel.</p>
-
-                <h4>₹220</h4>
-
-            </div>
+            </article>
 
 
-            <div class="menu-card">
+            <!-- MENU ITEM 2 -->
+            <article class="menu-card">
 
                 <img
-                    src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600"
+                    src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700"
+                    alt="Caramel latte">
+
+                <div class="menu-info">
+
+                    <div class="menu-title">
+                        <h3>Caramel Latte</h3>
+                        <span>₹220</span>
+                    </div>
+
+                    <p>
+                        Smooth coffee with a caramel twist.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- MENU ITEM 3 -->
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700"
                     alt="Chocolate brownie">
 
-                <h3>Chocolate Brownie</h3>
+                <div class="menu-info">
 
-                <p>Delicious chocolate dessert.</p>
+                    <div class="menu-title">
+                        <h3>Chocolate Brownie</h3>
+                        <span>₹160</span>
+                    </div>
 
-                <h4>₹160</h4>
+                    <p>
+                        A rich and delicious chocolate treat.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- MENU ITEM 4 -->
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700"
+                    alt="Hot espresso coffee">
+
+                <div class="menu-info">
+
+                    <div class="menu-title">
+                        <h3>Classic Espresso</h3>
+                        <span>₹140</span>
+                    </div>
+
+                    <p>
+                        Bold, smooth and beautifully aromatic.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- MENU ITEM 5 -->
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                    alt="Chocolate cake">
+
+                <div class="menu-info">
+
+                    <div class="menu-title">
+                        <h3>Chocolate Cake</h3>
+                        <span>₹190</span>
+                    </div>
+
+                    <p>
+                        Soft cake with delicious chocolate flavour.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- MENU ITEM 6 -->
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=700"
+                    alt="Refreshing cold drink">
+
+                <div class="menu-info">
+
+                    <div class="menu-title">
+                        <h3>Cold Coffee</h3>
+                        <span>₹200</span>
+                    </div>
+
+                    <p>
+                        Chilled coffee for a refreshing break.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="features section-padding">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">THE VELVET EXPERIENCE</p>
+
+            <h2>Why Choose Us?</h2>
+
+        </div>
+
+        <div class="features-container">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">☕</div>
+
+                <h3>Quality Coffee</h3>
+
+                <p>
+                    Enjoy carefully prepared coffee
+                    and delightful flavours.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">✦</div>
+
+                <h3>Beautiful Ambience</h3>
+
+                <p>
+                    A comfortable atmosphere for
+                    relaxing and spending time.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">♡</div>
+
+                <h3>Made With Care</h3>
+
+                <p>
+                    Every order is prepared with
+                    attention and passion.
+                </p>
 
             </div>
 
@@ -150,41 +360,83 @@
     </section>
 
 
-    <!-- TESTIMONIAL SECTION -->
-    <section id="reviews" class="reviews">
+    <!-- TESTIMONIALS -->
+    <section class="reviews section-padding" id="reviews">
 
         <div class="section-heading">
 
-            <p>CUSTOMER EXPERIENCES</p>
+            <p class="eyebrow">KIND WORDS</p>
 
-            <h2>What People Say</h2>
+            <h2>What Our Guests Say</h2>
 
         </div>
 
         <div class="review-container">
 
-            <div class="review-card">
+            <article class="review-card">
+
+                <div class="stars">★★★★★</div>
 
                 <p>
-                    "Beautiful ambience and amazing coffee.
-                    A wonderful place to relax."
+                    "Beautiful ambience, lovely coffee
+                    and a wonderful place to relax."
                 </p>
 
                 <h3>Rahul S.</h3>
 
-            </div>
+                <span>Customer</span>
+
+            </article>
 
 
-            <div class="review-card">
+            <article class="review-card">
+
+                <div class="stars">★★★★★</div>
 
                 <p>
-                    "Loved the atmosphere and delicious
-                    desserts. Definitely worth visiting."
+                    "The desserts were delicious and
+                    the atmosphere was amazing."
                 </p>
 
                 <h3>Priya M.</h3>
 
-            </div>
+                <span>Customer</span>
+
+            </article>
+
+        </div>
+
+        <p class="sample-note">
+            Sample testimonials for this demonstration website.
+        </p>
+
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="gallery section-padding" id="gallery">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">A GLIMPSE INSIDE</p>
+
+            <h2>Our Café Moments</h2>
+
+        </div>
+
+        <div class="gallery-container">
+
+            <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700"
+                alt="Freshly brewed coffee">
+
+            <img
+                src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=700"
+                alt="Cosy cafe seating">
+
+            <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700"
+                alt="Coffee cup on a table">
 
         </div>
 
@@ -192,83 +444,189 @@
 
 
     <!-- CONTACT SECTION -->
-    <section id="contact" class="contact">
+    <section class="contact section-padding" id="contact">
 
         <div class="section-heading">
 
-            <p>GET IN TOUCH</p>
+            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
 
-            <h2>Visit Our Café</h2>
+            <h2>Let's Connect</h2>
+
+            <p>
+                Have a question or want to plan a visit?
+                Get in touch with us.
+            </p>
 
         </div>
 
-        <form id="enquiryForm">
+        <div class="contact-container">
 
-            <input
-                type="text"
-                id="name"
-                placeholder="Your Name"
-                required
-            >
+            <!-- CONTACT DETAILS -->
+            <div class="contact-info">
 
-            <input
-                type="email"
-                id="email"
-                placeholder="Your Email"
-                required
-            >
+                <h3>Visit Velvet Roast</h3>
 
-            <input
-                type="tel"
-                id="phone"
-                placeholder="10-digit Phone Number"
-                pattern="[0-9]{10}"
-                required
-            >
+                <div class="contact-item">
 
-            <textarea
-                id="message"
-                placeholder="Your Message"
-                required
-            ></textarea>
+                    <span>PHONE</span>
 
-            <button type="submit">
-                Send Enquiry
-            </button>
+                    <a href="tel:9022043171">
+                        +91 90220 43171
+                    </a>
 
-            <p id="formMessage" aria-live="polite"></p>
+                </div>
 
-        </form>
+
+                <div class="contact-item">
+
+                    <span>EMAIL</span>
+
+                    <a href="mailto:valvetroast@gmail.com">
+                        valvetroast@gmail.com
+                    </a>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <span>ADDRESS</span>
+
+                    <p>
+                        Near Thane Railway Station,
+                        Thane, Maharashtra, India.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <span>OPENING HOURS</span>
+
+                    <p>
+                        Monday – Sunday<br>
+                        9:00 AM – 10:00 PM
+                    </p>
+
+                </div>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Thane+Railway+Station+Thane+Maharashtra"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-btn">
+
+                    View Location on Map →
+
+                </a>
+
+                <p class="sample-note">
+                    Location and opening hours are sample
+                    details for this project.
+                </p>
+
+            </div>
+
+
+            <!-- ENQUIRY FORM -->
+            <div class="contact-form-box">
+
+                <h3>Send Us an Enquiry</h3>
+
+                <form id="enquiryForm">
+
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        minlength="2"
+                        maxlength="60"
+                        required
+                    >
+
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="10-digit phone number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        inputmode="numeric"
+                        required
+                    >
+
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        placeholder="Write your message here..."
+                        minlength="5"
+                        maxlength="500"
+                        required
+                    ></textarea>
+
+
+                    <button type="submit" class="submit-btn">
+                        Send Enquiry
+                    </button>
+
+                    <p id="formMessage" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </div>
 
     </section>
 
+    </main>
+
 
     <!-- FOOTER -->
-    <footer>
+    <footer class="footer">
 
-        <h2>VELVET ROAST.</h2>
+        <a href="#home" class="logo">
+            VELVET <span>ROAST.</span>
+        </a>
 
         <p>
             Crafted with passion. Served with love.
         </p>
 
-        <a
-            href="https://devendranaringrekar26-max.github.io/devendra-protfolio./"
-            class="github-link"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            View My GitHub Portfolio
-        </a>
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+
+        </div>
 
         <p class="copyright">
-            © 2026 Velvet Roast. All Rights Reserved.
+            © 2027 Velvet Roast. All Rights Reserved.
         </p>
 
     </footer>
 
 
-    <!-- JAVASCRIPT CONNECTION -->
+    <!-- JAVASCRIPT FILE -->
     <script src="script.js"></script>
 
 </body>
